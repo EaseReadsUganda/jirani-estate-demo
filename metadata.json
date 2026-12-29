@@ -1,0 +1,6 @@
+{
+  "name": "Havenly",
+  "description": "Real estate made easy and transparent. Discover handpicked modern homes, luxury estates, and expert property guidance all in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
